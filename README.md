@@ -45,3 +45,11 @@ python -m http.server 5500
 ```
 
 Depois abra `http://127.0.0.1:5500/index.html` no navegador.
+
+## Dependências de desenvolvimento
+
+Para preparar o ambiente de testes (sem testes implementados ainda):
+
+```bash
+./.venv/bin/python -m pip install -r backend/requirements-dev.txt
+```

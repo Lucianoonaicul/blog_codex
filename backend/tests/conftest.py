@@ -14,7 +14,9 @@ import app as app_module
 
 @pytest.fixture()
 def client() -> TestClient:
-    return TestClient(app_module.app)
+    test_client = TestClient(app_module.app)
+    yield test_client
+    test_client.close()
 
 
 @pytest.fixture(autouse=True)
